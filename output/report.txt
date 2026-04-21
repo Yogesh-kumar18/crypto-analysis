@@ -1,0 +1,29 @@
+=== Trading vs Sentiment Analysis ===
+
+Average Profit:
+classification
+Extreme Fear       1.891632
+Extreme Greed    205.816345
+Fear             128.287950
+Greed             53.988003
+Neutral           27.088803
+Name: closedPnL, dtype: float64
+
+Trade Count:
+classification
+Fear             13869
+Greed            11292
+Extreme Greed     5621
+Neutral           2756
+Extreme Fear      2326
+Name: count, dtype: int64
+
+Win Rate:
+classification
+Extreme Fear     0.292777
+Extreme Greed    0.553282
+Fear             0.381787
+Greed            0.435707
+Neutral          0.494920
+Name: win, dtype: float64
+
